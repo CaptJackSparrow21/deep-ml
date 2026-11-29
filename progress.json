@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:15:10.320Z",
+  "generated_at": "2026-11-29T11:29:22.135Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -874,6 +874,19 @@
       "last_pushed_at": "2026-11-28T13:15:09.620Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:120": {
+      "kind": "problem",
+      "id": "120",
+      "title": "Bhattacharyya Distance Between Two Distributions",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/120",
+      "path": "problems/0120-bhattacharyya-distance-between-two-distributions",
+      "first_solved_at": "2026-11-29T11:29:21.334Z",
+      "last_pushed_at": "2026-11-29T11:29:21.334Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
