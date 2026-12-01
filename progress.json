@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:33:04.458Z",
+  "generated_at": "2026-12-01T12:06:03.544Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -898,6 +898,19 @@
       "path": "problems/0123-calculate-computational-efficiency-of-moe",
       "first_solved_at": "2026-11-30T13:33:03.512Z",
       "last_pushed_at": "2026-11-30T13:33:03.512Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:141": {
+      "kind": "problem",
+      "id": "141",
+      "title": "Shift and Scale Array to Target Range",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/141",
+      "path": "problems/0141-shift-and-scale-array-to-target-range",
+      "first_solved_at": "2026-12-01T12:06:02.527Z",
+      "last_pushed_at": "2026-12-01T12:06:02.527Z",
       "language": "python",
       "lines": 17
     }
