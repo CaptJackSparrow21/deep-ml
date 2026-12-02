@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:06:03.544Z",
+  "generated_at": "2026-12-02T12:32:50.425Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -913,6 +913,19 @@
       "last_pushed_at": "2026-12-01T12:06:02.527Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:147": {
+      "kind": "problem",
+      "id": "147",
+      "title": "GeLU Activation Function ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/147",
+      "path": "problems/0147-gelu-activation-function",
+      "first_solved_at": "2026-12-02T12:32:49.458Z",
+      "last_pushed_at": "2026-12-02T12:32:49.458Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
