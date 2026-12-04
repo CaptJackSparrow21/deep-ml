@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:51:27.141Z",
+  "generated_at": "2026-12-04T17:11:49.152Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -974,6 +974,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-04T16:51:26.050Z",
       "last_pushed_at": "2026-12-04T16:51:26.050Z"
+    },
+    "math:409": {
+      "kind": "math",
+      "id": "409",
+      "title": "Schur Complements and the Partitioned Inverse",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/409",
+      "path": "math/0409-schur-complements-and-the-partitioned-inverse",
+      "first_solved_at": "2026-12-04T17:11:48.454Z",
+      "last_pushed_at": "2026-12-04T17:11:48.454Z"
     }
   }
 }
