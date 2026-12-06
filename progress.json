@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:05:14.663Z",
+  "generated_at": "2026-12-06T13:15:45.031Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1009,6 +1009,19 @@
       "last_pushed_at": "2026-12-05T11:05:13.976Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:1774": {
+      "kind": "problem",
+      "id": "1774",
+      "title": "Woodbury, Sherman-Morrison and the Determinant Lemma",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1774",
+      "path": "problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma",
+      "first_solved_at": "2026-12-06T13:15:44.201Z",
+      "last_pushed_at": "2026-12-06T13:15:44.201Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
