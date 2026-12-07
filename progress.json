@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:02:02.265Z",
+  "generated_at": "2026-12-07T10:46:45.940Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1033,6 +1033,17 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-12-07T10:02:01.488Z",
       "last_pushed_at": "2026-12-07T10:02:01.488Z"
+    },
+    "math:412": {
+      "kind": "math",
+      "id": "412",
+      "title": "Condition Numbers: Why the Determinant Lies About Near-Singularity",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/412",
+      "path": "math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity",
+      "first_solved_at": "2026-12-07T10:46:45.202Z",
+      "last_pushed_at": "2026-12-07T10:46:45.202Z"
     }
   }
 }
