@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**105** solved · 91 problems · 0 labs · 12 math · 2 intuition
+**106** solved · 92 problems · 0 labs · 12 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Partitioned Inverse via Schur Complements](https://www.deep-ml.com/problems/1775) | medium | 2026-12-05 | [solution](problems/1775-partitioned-inverse-via-schur-complements) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-10-28 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-12-06 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
+| [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-12-30 | [solution](problems/0201-qr-decomposition) |
 | [Singular Value Decomposition (SVD) of 2x2 Matrix](https://www.deep-ml.com/problems/12) | hard | 2026-10-29 | [solution](problems/0012-singular-value-decomposition-svd-of-2x2-matrix) |
 
 ## Math
